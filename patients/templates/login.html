@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Login | Patient Management System{% endblock %}
+
+{% block content %}
+<img src="{% static 'images/hospital.jpg' %}" alt="Login" style="width:100%; height:auto;">
+    <h2>Login</h2>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Login</button>
+    </form>
+{% endblock %}

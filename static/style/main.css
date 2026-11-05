@@ -1,0 +1,19 @@
+h2{
+    color: blue;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+
+}
+nav{
+    background-color: #440ec1;
+    padding: 10px;
+    text-align: center;
+    text-decoration: none;
+}
+p{
+    color: #333;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
