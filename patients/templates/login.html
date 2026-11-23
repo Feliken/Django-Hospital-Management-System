@@ -3,10 +3,15 @@
 {% block title %}Login | Patient Management System{% endblock %}
 
 {% block content %}
-<img src="{% static 'images/hospital.jpg' %}" alt="Login" style="width:100%; height:auto;">
+
     <h2>Login</h2>
     <form method="post">
         {% csrf_token %}
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" required><br><br>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required><br>
+        <button type="submit" class="btn btn-primary">Login</button>
         {{ form.as_p }}
         <button type="submit">Login</button>
     </form>

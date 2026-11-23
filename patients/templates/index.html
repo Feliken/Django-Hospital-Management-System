@@ -3,8 +3,16 @@
 {% block title %}Home | Patient Management System{% endblock %}
 
 {% block content %}
-<img src="{% static 'images/doctors.jpg' %}" alt="Hospital" style="width:100%; height:auto;">
+
     <h2>Welcome to the Patient Management System</h2>
     <p>This is the home page.</p>
     <p>Use the navigation bar to access different sections of the application.</p>
+
+    <form method="post">
+
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit" class="btn btn-primary">Register</button>
+    </form>
+    <p>Already have an acoount? <a href="{% url 'login' %}">Login here</a></p>
 {% endblock %}
